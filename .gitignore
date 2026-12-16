@@ -1,0 +1,6 @@
+node_modules/
+vibe/node_modules
+vibe/dist/
+vibe/.vite-cache/
+vibe/.env.local
+vibe/.env.*.local

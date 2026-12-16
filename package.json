@@ -1,0 +1,8 @@
+{
+  "name": "linkgen-vibe-public-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:demo": "npm run build:demo --prefix vibe && node scripts/publish-demo.mjs"
+  }
+}
